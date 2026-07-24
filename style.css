@@ -1,0 +1,28 @@
+html,
+body{
+    height:100%;
+}
+
+body{
+    display:flex;
+    flex-direction:column;
+}
+
+.hero{
+    background-image:url("https://images.unsplash.com/photo-1498050108023-c5249f4df085");
+    background-size:cover;
+    background-position:center;
+    height:90vh;
+}
+
+.hero h1{
+    font-weight:bold;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+footer{
+    margin-top:auto;
+}
